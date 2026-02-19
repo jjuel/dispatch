@@ -1,0 +1,40 @@
+# Zig build artifacts
+zig-cache/
+.zig-cache/
+zig-out/
+build/
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+
+# Debug files
+*.pdb
+*.dSYM/
+
+# Dependencies (if using git submodules)
+dep/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Log files
+*.log
